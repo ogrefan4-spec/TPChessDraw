@@ -61,6 +61,7 @@ public class Square extends Parent {
         background.setStroke(Color.GOLD);
     }
 
+
     public void resetHighlighting() {
         background.setStroke(Color.TRANSPARENT);
     }

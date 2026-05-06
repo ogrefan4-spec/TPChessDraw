@@ -141,6 +141,10 @@ public class Game {
         return null;
     }
 
+    private void recordResultInAFile() {
+
+    }
+
     /** Vérifie si une case est attaquée par une couleur donnée */
     private boolean isSquareAttackedBy(Coordinates target, PlayerColour attackerColour) {
         for (int row = 0; row < SIZE; row++) {
